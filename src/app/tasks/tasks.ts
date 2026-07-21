@@ -20,22 +20,15 @@ export class Tasks {
   
   get selectedUserTasks() {
     return this.tasksService.getUserTasks(this.userId);
-  }
-
-  onCompleteTask(id: string){
-    
+  
   }
 
    onStartAddTask() {
     this.isAddingTask = true;
    }
 
-   onCancelAddTask() {
+   onCloseAddTask() {
     this.isAddingTask = false;
-   }
+   } 
+  }
 
-   onAddTask(taskData: NewTaskData) {
-    
-    this.isAddingTask = false;
-   }
-} 
